@@ -28,5 +28,6 @@ import { createHome } from "./home.js";
   footer.appendChild(copyrightFooter);
   body.appendChild(footer);
 
-  createHome();
+  // event listeners
+  createHome(); // make and eventlistener
 })();
