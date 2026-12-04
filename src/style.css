@@ -50,8 +50,8 @@ nav {
   font-family: var(--headingFont);
   color: black;
   text-shadow: 2px 2px 0 var(--colorGold);
-  font-size: 3.2em;
-  letter-spacing: 10px;
+  font-size: 3.4em;
+  letter-spacing: 11px;
   margin: 0;
   padding: 0;
 }
@@ -82,4 +82,21 @@ button:hover {
   margin: 60px auto 0;
   background-color: rgba(0, 0, 0, 0.6);
   color: var(--colorSand);
+}
+
+footer {
+  display: block;
+  background-color: black;
+  color: var(--colorSand);
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  border-top: 5px solid var(--colorRed);
+}
+
+footer ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  justify-content: space-between;
 }
