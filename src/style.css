@@ -1,14 +1,85 @@
-body {
-  background-color: green;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-/* 
-Colors extracted from image-1.jpg
-RGB(172,42,12)
-RGB(91,172,158)
-RGB(105,51,33)
-RGB(189,139,44)
-RGB(194, 178, 128)
+:root {
+  --colorRed: rgb(172, 42, 12);
+  --colorTeal: rgb(91, 172, 158);
+  --colorBrown: rgb(105, 51, 33);
+  --colorGold: rgb(189, 139, 44);
+  --colorSand: rgb(194, 178, 128);
+  --headingFont: "Playfair Display", serif;
+  --bodyFont: "Source Sans 3", sans-serif;
+}
 
-Playfair Display (heading)
-Source Sans 3 (body)   */
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: var(--colorSand);
+  font-family: var(--bodyFont);
+  background-image:
+    linear-gradient(rgba(194, 178, 128, 0.6), rgba(194, 178, 128, 0.6)),
+    url("./img/image-1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: var(--colorTeal);
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-bottom: 5px solid var(--colorGold);
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.logo {
+  font-family: var(--headingFont);
+  color: black;
+  text-shadow: 2px 2px 0 var(--colorGold);
+  font-size: 3.2em;
+  letter-spacing: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  padding: 5px 10px;
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0 20px;
+  background-color: var(--colorTeal);
+  border: none;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  color: black;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px var(--colorGold);
+  color: var(--colorGold);
+  border-radius: 10px;
+}
+
+#content {
+  max-width: 60%;
+  margin: 60px auto 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: var(--colorSand);
+}
