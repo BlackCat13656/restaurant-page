@@ -1,11 +1,16 @@
 import "./style.css";
 import { createHome } from "./home.js";
+import { createMenu } from "./menu.js";
+import { createAbout } from "./about.js";
 
 (() => {
   const body = document.querySelector("body");
   const header = document.querySelector("header");
   const logo = document.createElement("h1");
   const title = document.createElement("h1");
+  const homeBtn = document.querySelector("nav button:nth-child(1)");
+  const menuBtn = document.querySelector("nav button:nth-child(2)");
+  const aboutBtn = document.querySelector("nav button:nth-child(3)");
 
   const footer = document.createElement("footer");
   const insideFooter = document.createElement("div");
@@ -28,6 +33,10 @@ import { createHome } from "./home.js";
   footer.appendChild(copyrightFooter);
   body.appendChild(footer);
 
+  createHome();
+
   // event listeners
-  createHome(); // make and eventlistener
+  homeBtn.addEventListener("click", createHome);
+  menuBtn.addEventListener("click", createMenu);
+  aboutBtn.addEventListener("click", createAbout);
 })();

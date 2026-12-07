@@ -132,6 +132,8 @@ button.menu-btn:hover {
   flex-direction: column;
   align-items: center;
   padding: 20px;
+
+  animation: content-transition 1s ease-in-out;
 }
 
 #content h1,
@@ -202,5 +204,14 @@ footer div:last-child {
 
   #content h1 {
     font-size: 1.8rem;
+  }
+}
+
+@keyframes content-transition {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }
