@@ -1,48 +1,37 @@
 export const createMenu = () => {
   const content = document.querySelector("#content");
   const div = document.createElement("div");
-  const h3 = document.createElement("h3");
-  const text = document.createElement("p");
+  const h2 = document.createElement("h2");
+  const menu = document.createElement("div");
 
   content.textContent = "";
 
   div.classList.add("hero");
+  menu.classList.add("menu");
+  h2.textContent = "Menu";
+
+  menu.innerHTML = `<h4>Tacos (4 per order)</h4>
+    <ul>
+      <li>Birria: <span>$9</span></li>
+      <li>Carne Asada: <span>$8</span></li>
+      <li>Al Pastor: <span>$8</span></li>
+      <li>Carnitas: <span>$8</span></li>
+      <li>Grilled Veggie: <span>$7</span></li>
+    </ul>
+    <h4>Drinks</h4>
+    <ul>
+      <li>Horchata: <span>$3</span></li>
+      <li>Jamaica (hibiscus tea): <span>$3</span></li>
+      <li>Mexican Soda: <span>$3</span></li>
+      <li>Agua Fresca: <span>$3</span></li>
+    </ul>
+    <h4>Dessert</h4>
+    <ul>
+      <li>Churros: <span>$5</span></li>
+      <li>Flan: <span>$5</span></li>
+    </ul>`;
+
   content.appendChild(div);
-
-  h3.textContent = "Menu";
-  div.appendChild(h3);
+  div.appendChild(h2);
+  div.appendChild(menu);
 };
-
-// Tacos (2 per order)
-
-// Birria: $9
-// Carne Asada: $8
-// Al Pastor: $8
-// Carnitas: $8
-// Grilled Veggie: $7
-
-// Especiales
-
-// Quesadilla with Chicken: $10
-// Burrito Grande: $11
-// Nachos Perla: $9
-// Enchiladas Verdes: $12
-
-// Sides
-
-// Rice and Beans: $4
-// Chips and Salsa: $3
-// Guacamole: $5
-// Elote (corn on the cob): $4
-
-// Drinks
-
-// Horchata: $3
-// Jamaica (hibiscus tea): $3
-// Mexican Soda: $3
-// Agua Fresca: $3
-
-// Dessert
-
-// Churros: $5
-// Flan: $5

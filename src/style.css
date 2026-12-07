@@ -127,6 +127,10 @@ button.menu-btn:hover {
   color: var(--colorSand);
 }
 
+.about-text {
+  text-align: left;
+}
+
 .hero {
   display: flex;
   flex-direction: column;
@@ -137,7 +141,7 @@ button.menu-btn:hover {
 }
 
 #content h1,
-#content h3 {
+#content h2 {
   font-family: var(--headingFont);
   color: var(--colorGold);
   margin: 0 0 16px;
@@ -145,14 +149,28 @@ button.menu-btn:hover {
   letter-spacing: 2px;
 }
 
-#content h1 {
-  font-size: 2.4rem;
-}
-
 #content p {
   font-size: 1.1rem;
   max-width: 60ch;
   margin: 0 0 16px;
+}
+
+.menu h4 {
+  margin: 0;
+  color: var(--colorTerracotta);
+}
+
+.menu ul {
+  padding: 0;
+}
+
+.menu ul li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.menu span {
+  color: var(--colorGold);
 }
 
 /* footer container */
@@ -199,11 +217,9 @@ footer div:last-child {
     font-size: 2.4em;
     letter-spacing: 6px;
   }
-
-  #content h1 {
-    font-size: 1.8rem;
-  }
 }
+
+/* animations */
 
 @keyframes content-transition {
   from {
