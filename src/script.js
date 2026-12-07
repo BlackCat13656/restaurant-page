@@ -7,7 +7,6 @@ import { createAbout } from "./about.js";
   const body = document.querySelector("body");
   const header = document.querySelector("header");
   const logo = document.createElement("h1");
-  const title = document.createElement("h1");
   const homeBtn = document.querySelector("nav button:nth-child(1)");
   const menuBtn = document.querySelector("nav button:nth-child(2)");
   const aboutBtn = document.querySelector("nav button:nth-child(3)");
@@ -20,7 +19,6 @@ import { createAbout } from "./about.js";
   logo.classList.add("logo");
   logo.innerText = "Tacos la Perla";
   header.appendChild(logo);
-  title.innerText = "Tacos la Perla";
 
   // footer
   insideFooter.innerHTML = `<ul>

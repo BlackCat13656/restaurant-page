@@ -1,5 +1,6 @@
 export const createHome = () => {
   // global variables
+
   const content = document.querySelector("#content");
   const div = document.createElement("div");
   const h3 = document.createElement("h3");

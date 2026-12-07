@@ -141,14 +141,12 @@ button.menu-btn:hover {
   font-family: var(--headingFont);
   color: var(--colorGold);
   margin: 0 0 16px;
+  border-bottom: 2px solid rgba(172, 42, 12, 0.5);
+  letter-spacing: 2px;
 }
 
 #content h1 {
   font-size: 2.4rem;
-}
-
-#content h3 {
-  font-size: 1.5rem;
 }
 
 #content p {
